@@ -1,0 +1,10 @@
+node_modules/
+test-artifacts/
+dist/
+dist-offline/
+*.log
+.DS_Store
+Thumbs.db
+.env
+.env.*
+slay-the-singularity-save.json
